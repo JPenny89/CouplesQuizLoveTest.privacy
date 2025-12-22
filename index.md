@@ -1,0 +1,45 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 48.0px 'Helvetica Neue'; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 24.0px 'Helvetica Neue'; -webkit-text-stroke: #000000; min-height: 29.0px}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 24.0px 'Helvetica Neue'; -webkit-text-stroke: #000000}
+    p.p4 {margin: 0.0px 0.0px 2.0px 0.0px; font: 24.0px 'Helvetica Neue'; -webkit-text-stroke: #000000; min-height: 29.0px}
+    p.p5 {margin: 0.0px 0.0px 2.0px 0.0px; font: 30.0px 'Helvetica Neue'; -webkit-text-stroke: #000000}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 30.0px 'Helvetica Neue'; -webkit-text-stroke: #000000}
+    span.s1 {font-kerning: none}
+    span.s2 {font: 24.0px 'Helvetica Neue'; text-decoration: underline ; font-kerning: none; color: #0000c9; -webkit-text-stroke: 0px #0000c9}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1"><b>Couples Quiz: Love Test Privacy Policy</b><b></b></span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p3"><span class="s1">This policy applies to all information collected or submitted via the Couples Quiz: Love Test app.</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1"><b>Information We Collect</b><b></b></span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p3"><span class="s1">Couples Quiz: Love Test does not collect any information. Any data related to your quiz is only stored on the device temporarily until a new game is started, or if you quit the app. Data is never transmitted over the internet.</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1"><b>Notifications</b><b></b></span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p3"><span class="s1">We may request your permission to send device notifications from within the app.</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1"><b>Your Consent</b><b></b></span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p3"><span class="s1">By using this app you consent to our privacy policy.</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s1"><b>Contacting Us</b><b></b></span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p3"><span class="s1">If you have questions regarding this privacy policy, please <a href="https://jpenny89.github.io/"><span class="s2">visit our support page</span></a>.</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p6"><span class="s1"><b>Changes to This Privacy Policy</b><b></b></span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p3"><span class="s1">This Privacy Policy may be updated from time to time. You are therefore advised to review this page periodically to monitor for any changes. If the Privacy Policy is revised, the new version will be posted to the same page. These changes are effective immediately after they are posted on this page.</span></p>
+</body>
+</html>
