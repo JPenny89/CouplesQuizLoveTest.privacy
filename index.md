@@ -19,7 +19,7 @@
 <body>
 <p class="p1"><span class="s1"><b>Couples Quiz: Love Test - Privacy Policy</b></span></p>
 <p class="p2"><span class="s1"></span><br></p>
-<p class="p3"><span class="s1">Last updated: 7 December 2026</span></p>
+<p class="p3"><span class="s1">Last updated: 15 December 2026</span></p>
 <p class="p2"><span class="s1"></span><br></p>
 <p class="p3"><span class="s1">This policy explains what information the Couples Quiz: Love Test app ("the app", "we", "us") for iPhone and iPad uses, and why. The app is developed by James Penny, who is responsible for the information described in this policy. Contact: <a href="mailto:talktoapps@gmail.com"><span class="s2">talktoapps@gmail.com</span></a></span></p>
 <p class="p4"><span class="s1"></span><br></p>
@@ -89,7 +89,7 @@
 
 <p class="p5"><span class="s1"><b>Children</b></span></p>
 <p class="p2"><span class="s1"></span><br></p>
-<p class="p3"><span class="s1">The app is rated 17+ on the App Store and is not intended for children.</span></p>
+<p class="p3"><span class="s1">The app is rated 16+ on the App Store and is not intended for children.</span></p>
 <p class="p4"><span class="s1"></span><br></p>
 
 <p class="p5"><span class="s1"><b>Changes to This Privacy Policy</b></span></p>
