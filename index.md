@@ -49,11 +49,12 @@
 <p class="p3"><span class="s1">• Device and app details, such as device model, operating system and app version, and language and region settings</span></p>
 <p class="p3"><span class="s1">• Your App Store purchase and subscription history for this app, such as which plan you have, when it started and whether it will renew</span></p>
 <p class="p3"><span class="s1">• The times you open the app and which plan you chose</span></p>
+<p class="p3"><span class="s1">• A token from Apple, normally sent once when you first open the app. It can show whether you installed the app because of one of our ads on the App Store (Apple Ads), and which ad it was. It does not include your name or Apple Account details</span></p>
 <p class="p3"><span class="s1">• Your IP address, which is part of any internet connection. Adapty also uses it to work out which country you are in (not your precise location)</span></p>
 <p class="p2"><span class="s1"></span><br></p>
 <p class="p3"><span class="s1">We don&#39;t receive your name, email address or Apple Account details, and this information does not include anything you create in the app.</span></p>
 <p class="p2"><span class="s1"></span><br></p>
-<p class="p3"><span class="s1">We do not ask for permission to track you, so the app does not access your device&#39;s advertising identifier, and none of this information is used for advertising or sold.</span></p>
+<p class="p3"><span class="s1">We do not ask for permission to track you, so the app does not access your device&#39;s advertising identifier, and none of this information is used to show you ads or sold.</span></p>
 <p class="p2"><span class="s1"></span><br></p>
 <p class="p3"><span class="s1">Adapty processes this information on our behalf and only according to our instructions. You can read <a href="https://adapty.io/privacy"><span class="s2">Adapty&#39;s privacy policy</span></a>.</span></p>
 <p class="p4"><span class="s1"></span><br></p>
