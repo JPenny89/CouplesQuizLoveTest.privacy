@@ -90,7 +90,7 @@
 
 <p class="p5"><span class="s1"><b>Children</b></span></p>
 <p class="p2"><span class="s1"></span><br></p>
-<p class="p3"><span class="s1">The app is rated 16+ on the App Store and is not intended for children.</span></p>
+<p class="p3"><span class="s1">The app is made for couples and is not intended for children. The minimum age to use it is set out in the app's Terms and Conditions, and is 16 in most countries.</span></p>
 <p class="p4"><span class="s1"></span><br></p>
 
 <p class="p5"><span class="s1"><b>Changes to This Privacy Policy</b></span></p>
