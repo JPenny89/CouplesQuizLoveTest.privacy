@@ -3,7 +3,7 @@
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
   <meta http-equiv="Content-Style-Type" content="text/css">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Couples Quiz: Love Test - Privacy Policy</title>
+  <title>Couple Quiz: Love Test Game (previously Couples Quiz: Love Test) - Privacy Policy</title>
   <meta name="Generator" content="Cocoa HTML Writer">
   <meta name="CocoaVersion" content="2575.7">
   <style type="text/css">
@@ -17,11 +17,11 @@
   </style>
 </head>
 <body>
-<p class="p1"><span class="s1"><b>Couples Quiz: Love Test - Privacy Policy</b></span></p>
+<p class="p1"><span class="s1"><b>Couple Quiz: Love Test Game (previously Couples Quiz: Love Test) - Privacy Policy</b></span></p>
 <p class="p2"><span class="s1"></span><br></p>
 <p class="p3"><span class="s1">Last updated: 15 December 2026</span></p>
 <p class="p2"><span class="s1"></span><br></p>
-<p class="p3"><span class="s1">This policy explains what information the Couples Quiz: Love Test app ("the app", "we", "us") for iPhone and iPad uses, and why. The app is developed by James Penny, who is responsible for the information described in this policy. Contact: <a href="mailto:talktoapps@gmail.com"><span class="s2">talktoapps@gmail.com</span></a></span></p>
+<p class="p3"><span class="s1">This policy explains what information the Couple Quiz: Love Test Game (previously Couples Quiz: Love Test) app ("the app", "we", "us") for iPhone and iPad uses, and why. The app is developed by James Penny, who is responsible for the information described in this policy. Contact: <a href="mailto:talktoapps@gmail.com"><span class="s2">talktoapps@gmail.com</span></a></span></p>
 <p class="p4"><span class="s1"></span><br></p>
 
 <p class="p5"><span class="s1"><b>In Short</b></span></p>
